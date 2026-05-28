@@ -13,11 +13,11 @@ imagepath = os.path.join(dir,'image')
 docpath = os.path.join(dir,'documents')
 folder = os.listdir(dir)
 if not os.path.exists(musicpath):
-    os.mkdir('music')
+    os.mkdir(musicpath)
 if not os.path.exists(docpath):
-    os.mkdir('documents')
+    os.mkdir(docpath)
 if not os.path.exists(imagepath):
-    os.mkdir('image')
+    os.mkdir(imagepath)
 for i in folder:
     fullpath = os.path.join(dir,i)
     if os.path.isfile(fullpath):
