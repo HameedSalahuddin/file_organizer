@@ -23,11 +23,11 @@ for i in folder:
     if os.path.isfile(fullpath):
         name , ext = (os.path.splitext(i))
         if ext in ['.png','.jpg']:
-            shutil.move(fullpath,'image')
+            shutil.move(fullpath,imagepath)
         elif ext == '.mp3':
-            shutil.move(fullpath,'music')
+            shutil.move(fullpath,musicpath)
         elif ext in ['.pdf','.txt']:
-            shutil.move(fullpath,'documents')
+            shutil.move(fullpath,docpath)
         else:
             continue
         
