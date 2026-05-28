@@ -8,12 +8,15 @@ for item in files:
     else:
         print(item)
 dir = input('enter the folder you want to organize : ')
+musicpath = os.path.join(dir,'music')
+imagepath = os.path.join(dir,'image')
+docpath = os.path.join(dir,'documents')
 folder = os.listdir(dir)
-if not os.path.exists('music'):
+if not os.path.exists(musicpath):
     os.mkdir('music')
-if not os.path.exists('documents'):
+if not os.path.exists(docpath):
     os.mkdir('documents')
-if not os.path.exists('image'):
+if not os.path.exists(imagepath):
     os.mkdir('image')
 for i in folder:
     fullpath = os.path.join(dir,i)
